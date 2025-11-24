@@ -10,11 +10,29 @@ export const metadata: Metadata = {
   description: "Applied Technologies provides Engineering Manufacturing & Design services for Defense, Automotive, Construction Equipment manufacturers. ISO certified precision machining, CNC services in Pune.",
   keywords: "precision engineering, CNC machining, manufacturing solutions, construction equipment, aerospace parts, Pune, India, ISO certified",
   authors: [{ name: "Applied Technologies" }],
+  icons: {
+    icon: [
+      { url: '/favicon.png', sizes: '32x32', type: 'image/png' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+    ],
+  },
   openGraph: {
     title: "Applied Technologies - Precision Engineering & Manufacturing",
     description: "Supporting manufacturing companies in engineering to help create Innovative Products, Reduce Costs, and Shorten Development Cycles.",
     url: "https://www.appliedtek.co.in",
     siteName: "Applied Technologies",
+    images: [
+      {
+        url: '/images/logo.png',
+        width: 198,
+        height: 103,
+        alt: 'Applied Technologies Logo',
+      },
+    ],
     type: "website",
     locale: "en_IN",
   },

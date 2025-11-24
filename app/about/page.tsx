@@ -137,7 +137,7 @@ export default function About() {
             </div>
             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
               <h3 className="text-lg font-semibold text-accent mb-4">Banking Partner</h3>
-              <p className="text-xl text-gray-300 font-bold">Union Bank Ltd.</p>
+              <p className="text-xl text-gray-300 font-bold">Union Bank / HDFC Bank</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
               <h3 className="text-lg font-semibold text-accent mb-4">GST Number</h3>

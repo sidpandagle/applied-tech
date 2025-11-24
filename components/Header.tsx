@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState, useEffect } from 'react';
 import { Phone, Menu, X } from 'lucide-react';
 
@@ -21,30 +22,37 @@ export default function Header() {
     { name: 'Services', href: '/services' },
     { name: 'Technologies', href: '/technologies' },
     { name: 'Machines', href: '/machines' },
+    { name: 'Jacks Solutions', href: '/jacks' },
     { name: 'Clients', href: '/clients' },
     { name: 'Contact', href: '/contact' },
   ];
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? 'bg-card-bg/80 backdrop-blur-xl shadow-lg border-b border-border'
-          : 'bg-card-bg/95 backdrop-blur-sm shadow-md'
-      }`}
+      className={`sticky top-0 z-50 transition-all duration-300 bg-white shadow-md`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Top">
         <div className="w-full py-4 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 group">
-            <div className="text-2xl font-bold">
+          <Link href="/" className="flex items-center space-x-3 group">
+            <div className="relative w-24 h-12 flex-shrink-0">
+              <Image
+                src="/images/logo.png"
+                alt="Applied Technologies Logo"
+                width={200}
+                height={100}
+                className="object-contain group-hover:scale-105 transition-transform duration-200"
+                priority
+              />
+            </div>
+            {/* <div className="text-xl font-bold">
               <span className="text-brand-red group-hover:text-brand-red-dark transition-colors">
                 applied
               </span>
-              <span className="block text-sm text-text-tertiary font-medium tracking-[0.2em] uppercase">
+              <span className="block text-xs text-text-tertiary font-medium tracking-[0.2em] uppercase">
                 TECHNOLOGIES
               </span>
-            </div>
+            </div> */}
           </Link>
 
           {/* Desktop Navigation */}

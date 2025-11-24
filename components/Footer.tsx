@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { MapPin, Phone, Mail, Download, Linkedin, Facebook, Instagram, Twitter, ExternalLink } from 'lucide-react';
 
 export default function Footer() {
@@ -21,11 +22,22 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <div className="space-y-6">
-            <div>
-              <h3 className="text-2xl font-bold text-white mb-2">
-                <span className="text-brand-red">applied</span>
-              </h3>
-              <span className="text-xs text-gray-400 font-medium tracking-[0.3em] uppercase">TECHNOLOGIES</span>
+            <div className="flex items-center gap-3">
+              <div className="relative flex-shrink-0 rounded-lg p-4 bg-white">
+                <Image
+                  src="/images/logo.png"
+                  alt="Applied Technologies Logo"
+                  width={200}
+                  height={200}
+                  className="object-contain"
+                />
+              </div>
+              {/* <div>
+                <h3 className="text-xl font-bold text-white">
+                  <span className="text-brand-red">applied</span>
+                </h3>
+                <span className="text-xs text-gray-400 font-medium tracking-[0.2em] uppercase">TECHNOLOGIES</span>
+              </div> */}
             </div>
             <p className="text-gray-300 text-sm leading-relaxed">
               Supporting manufacturing companies in engineering to help create Innovative Products, Reduce Costs, and Shorten Development Cycles.
