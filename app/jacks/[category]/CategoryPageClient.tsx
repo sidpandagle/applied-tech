@@ -77,7 +77,7 @@ export default function CategoryPageClient({
           </Link>
 
           {/* Title */}
-          <div
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -88,14 +88,14 @@ export default function CategoryPageClient({
             <p className="text-xl text-gray-200 max-w-3xl">
               {category.description}
             </p>
-          </div>
+          </motion.div>
         </div>
       </section>
 
       {/* Products Grid */}
       <section className="py-20 bg-bg-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div
+          <motion.div
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"
@@ -103,7 +103,7 @@ export default function CategoryPageClient({
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
           >
             {category.products.map((product) => (
-              <div key={product.id} variants={itemVariants}>
+              <motion.div key={product.id} variants={itemVariants}>
                 <Card hover className="h-full flex flex-col">
                   {/* Product Image */}
                   <div className="relative mb-4 overflow-hidden rounded-lg group">
@@ -161,9 +161,9 @@ export default function CategoryPageClient({
                     </div>
                   </div>
                 </Card>
-              </div>
+              </motion.div>
             ))}
-          </div>
+          </motion.div>
         </div>
       </section>
 
